@@ -1,6 +1,6 @@
-# rset_survival_kit
+# Attendance_Tracker
 
-A new Flutter project.
+A new Flutter project,For attendance tracking
 
 ## Getting Started
 
